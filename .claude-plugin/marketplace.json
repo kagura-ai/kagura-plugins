@@ -13,7 +13,7 @@
   "plugins": [
     {
       "name": "kagura-memory",
-      "source": { "source": "github", "repo": "kagura-ai/memory-cloud" },
+      "source": { "source": "git-subdir", "url": "https://github.com/kagura-ai/memory-cloud.git", "path": "plugins/kagura-memory-claude" },
       "description": "Substrate · Memory Cloud. Persistent AI memory grounding the whole ecosystem — session-start/session-summary bracket every session; recall/remember/guide used throughout.",
       "category": "productivity",
       "keywords": ["kagura", "substrate", "memory"],
