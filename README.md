@@ -38,6 +38,11 @@ Read it bottom-up: **memory grounds everything**, **tools** give you a single sh
 
 Update the catalog later with `/plugin marketplace update`.
 
+Use Claude Code 2.1.288 or later, whichever plugin you want. `kagura-memory` installs
+from a subdirectory of its repository (`git-subdir`): before 2.1.69 Claude Code cannot
+load a catalog with such an entry, so none of its plugins install, and before 2.1.288
+the install can be incomplete with git older than 2.39.
+
 ### Codex / Desktop app
 
 The Codex catalog at `.agents/plugins/marketplace.json` currently includes only
