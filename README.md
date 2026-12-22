@@ -96,7 +96,7 @@ This is the connective tissue — most other plugins are more useful with memory
 | Plugin | Invoke | What it's for |
 |---|---|---|
 | **kagura-engineer** | `/kagura-engineer:run` · `:review` · `:goal` | Autonomous coding loop over Claude Code + Kagura Memory. Drives a task/issue to a PR. |
-| **gh-issue-driven** | `/gh-issue-driven:start` · `:ship` · `:goal` · … | Drives GitHub issues to PRs (start → implement → ship → review) with gates and HITL. |
+| **gh-issue-driven** | `/gh-issue-driven:start` · `:ship` · `:objective` · … | Drives GitHub issues to PRs (start → implement → ship → review) with gates and HITL. |
 
 ## Brand & ownership
 
